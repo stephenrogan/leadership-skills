@@ -59,28 +59,37 @@ Use this structure:
 ```markdown
 # Agent Output Review
 
-## Objective
-[What system, workflow, agent, or team capability is being designed or reviewed.]
+## Verdict
+[Accept / Revise / Reject], in one sentence with the main reason.
+- Confidence: [high / medium / low]
+- Can a busy leader act on this now? [yes / no, and why]
 
-## Current State
-- Humans:
-- Agents/workflows:
-- Tools/data:
-- Risks/unknowns:
+## What Was Reviewed
+- Output and agent:
+- Original brief and acceptance criteria:
+- Sources available to check against:
 
-## Design or Review
-[The architecture, brief, review, command center, governance plan, eval suite, or backlog.]
+## Claims Checked
+| Claim | Evidence found | Status |
+|---|---|---|
+| [claim] | [source, or none] | [supported / unsupported / wrong] |
 
-## Autonomy and Approval Boundaries
-- Agent may:
-- Agent must not:
-- Human approval required for:
+## Evidence Gaps
+- [What is missing, and why it matters to the decision]
 
-## Verification
-- Acceptance criteria:
-- Evidence required:
-- Review cadence:
-- Kill/rollback trigger:
+## Safety and Boundary Findings
+- [Unsafe recommendation, overreach, privacy or authority issue, or "none found"]
+
+## Fixes Required
+| Fix | Owner | Needed before use? |
+|---|---|---|
+| [specific change] | [name] | [yes / no] |
+
+## Human Acceptance
+- Who accepts this output:
+- What it may be used for:
+- What still needs separate approval:
+- When to review again, and what would withdraw acceptance:
 ```
 
 Expected deliverables:

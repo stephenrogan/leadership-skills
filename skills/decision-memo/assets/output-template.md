@@ -1,30 +1,35 @@
 # Output Template: decision-memo
 
-## Situation
+## Decision Required
+[The decision, written as one question.]
+- Decision owner:
+- Deadline:
 
-## Evidence and Signals
-
+## Evidence
 - Facts:
-- Patterns:
-- Hypotheses and confidence:
+- Interpretations, with confidence:
 - Missing context:
 
-## Recommended Focus
+## Options
+| Option | Upside | Downside | Cost | Reversibility | Second-order effect |
+|---|---|---|---|---|---|
+| [2-4 real choices, including no change if relevant] | | | | | |
 
-1.
-2.
-3.
+## Recommendation
+[One option, and why it beats the others.]
 
-## Artifact
+## Assumptions
+- [Assumption, and what would change the recommendation]
 
-Use the format that fits the workflow: agenda, memo, brief, map, plan, script, tracker, or decision record.
+## Dissent
+- [Who disagrees, and their strongest argument in fair terms]
 
-## Human Decisions Required
+## Human Decision Record
+- Final decision: [left blank until the decision owner decides]
+- Decided by, and date:
+- Approvals still needed:
 
--
-
-## Follow-Up
-
-- Owner:
-- Date:
+## Follow-Up and Revisit Trigger
+- Next action, owner, date:
 - Success signal:
+- Reopen this decision if:

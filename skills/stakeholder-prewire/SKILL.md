@@ -45,7 +45,7 @@ If inputs are missing, proceed with explicit assumptions and label confidence. D
 Follow this sequence:
 
 1. Map stakeholders by influence, impact, support, and likely concern
-2. Sequence conversations from allies to blockers to decision-makers
+2. Sequence the conversations. The usual order is allies, then blockers, then decision-makers. If the proposal affects jobs, budget or a decision-maker's own area, give that decision-maker early notice first, then return to them last for the decision
 3. Tailor the message to each stakeholder’s incentives and risk lens
 4. Prepare objection responses and concessions that do not violate principles
 5. Track alignment status and unresolved issues
@@ -122,6 +122,7 @@ Watch for these mistakes:
 - Overconfident claims from thin notes or sentiment.
 - Generic management advice with no artifact.
 - Automating sensitive judgment instead of preparing it.
+- Letting a decision-maker, or anyone whose job is affected, hear about it second-hand.
 - Producing too many options without a recommended default.
 - Treating leadership as text generation rather than accountability.
 

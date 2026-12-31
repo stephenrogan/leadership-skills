@@ -1,31 +1,33 @@
 # Output Template: agent-output-review
 
-## Objective
+## Verdict
+[Accept / Revise / Reject], in one sentence with the main reason.
+- Confidence: [high / medium / low]
+- Can a busy leader act on this now? [yes / no, and why]
 
-## Current State
+## What Was Reviewed
+- Output and agent:
+- Original brief and acceptance criteria:
+- Sources available to check against:
 
-- Humans:
-- Agents/workflows:
-- Tools/data:
-- Risks/unknowns:
+## Claims Checked
+| Claim | Evidence found | Status |
+|---|---|---|
+| [claim] | [source, or none] | [supported / unsupported / wrong] |
 
-## Design or Review
+## Evidence Gaps
+- [What is missing, and why it matters to the decision]
 
-## Autonomy and Approval Boundaries
+## Safety and Boundary Findings
+- [Unsafe recommendation, overreach, privacy or authority issue, or "none found"]
 
-- Agent may:
-- Agent must not:
-- Human approval required for:
+## Fixes Required
+| Fix | Owner | Needed before use? |
+|---|---|---|
+| [specific change] | [name] | [yes / no] |
 
-## Verification
-
-- Acceptance criteria:
-- Evidence required:
-- Review cadence:
-- Kill/rollback trigger:
-
-## Next Actions
-
-- Owner:
-- Due date:
-- Success signal:
+## Human Acceptance
+- Who accepts this output:
+- What it may be used for:
+- What still needs separate approval:
+- When to review again, and what would withdraw acceptance:

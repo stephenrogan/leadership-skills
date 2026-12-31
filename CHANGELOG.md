@@ -12,6 +12,11 @@ All notable changes to this project will be documented here.
 - CI matrix across Python 3.10, 3.11, and 3.12 with smoke eval artifact upload.
 - Public examples and launch assets for flagship skills.
 
+### Fixed
+
+- `agent-output-review` and `decision-memo`: the output format now matches what the skill asks for, including the verdict and the decision record.
+- `stakeholder-prewire`: a decision-maker whose people, budget or area is affected now gets early notice first.
+
 ### Changed
 
 - README repositioned around AI-native leadership: leaders managing humans, agents, workflows, memory, and governance.

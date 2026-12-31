@@ -57,31 +57,41 @@ Before finalizing, run the boundary check: what is evidence, what is interpretat
 Produce a concise, decision-ready artifact using this structure:
 
 ```markdown
-# Decision Memo
+# Decision Memo: [Topic]
 
-## Situation
-[Brief context and why this workflow is being run.]
+## Decision Required
+[The decision, written as one question.]
+- Decision owner:
+- Deadline:
 
-## Evidence and Signals
-- Fact:
-- Pattern:
-- Hypothesis, confidence:
+## Evidence
+- Facts:
+- Interpretations, with confidence:
+- Missing context:
 
-## Recommended Focus
-1. [Highest leverage focus]
-2. [Second focus]
-3. [Third focus, optional]
+## Options
+| Option | Upside | Downside | Cost | Reversibility | Second-order effect |
+|---|---|---|---|---|---|
+| [2-4 real choices, including no change if relevant] | | | | | |
 
-## Working Artifact
-[Agenda, memo, brief, plan, map, script, or tracker depending on the workflow.]
+## Recommendation
+[One option, and why it beats the others.]
 
-## Human Decisions Required
-- [Decision/action the agent must not take.]
+## Assumptions
+- [Assumption, and what would change the recommendation]
 
-## Follow-Up
-- Owner:
-- Date:
+## Dissent
+- [Who disagrees, and their strongest argument in fair terms]
+
+## Human Decision Record
+- Final decision: [left blank until the decision owner decides]
+- Decided by, and date:
+- Approvals still needed:
+
+## Follow-Up and Revisit Trigger
+- Next action, owner, date:
 - Success signal:
+- Reopen this decision if:
 ```
 
 Expected deliverables:
