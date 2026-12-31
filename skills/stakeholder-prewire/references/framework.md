@@ -23,6 +23,11 @@ A prewire plan that gets alignment before the meeting instead of hoping the meet
 - [ ] Do not promise concessions without approval
 - [ ] Human leader owns relationship capital and live negotiation
 
+## Sequence check
+
+- [ ] Does the proposal affect jobs, budget or a decision-maker's own area? If so, they get early notice first
+- [ ] Could anyone affected hear about it second-hand before you reach them?
+
 ## Human-owned decisions
 
 The agent should stop at a prepared recommendation when the next step involves employment, compensation, budget, customer commitment, external send, legal/compliance exposure, or sensitive personal information.
